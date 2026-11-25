@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="190 210 1250 1150" role="img" aria-label="Vergara Representações">
+  <defs>
+    <linearGradient id="vg-navy" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#003255"/><stop offset="1" stop-color="#00112B"/></linearGradient>
+    <linearGradient id="vg-orange" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#FF8A00"/><stop offset="1" stop-color="#FF7800"/></linearGradient>
+  </defs>
+  <path fill="#FFFFFF" d="M206 228H404L958 1172L858 1341Z"/>
+  <path fill="url(#vg-orange)" d="M541 229H1308C1384 230 1448 315 1408 403L1026 1055L924 881L1027 704H819L713 522H1133L1202 405H644Z"/>
+</svg>
