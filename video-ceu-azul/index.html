@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Por que o céu é azul? (prévia)</title>
+<style>
+  html, body { margin: 0; background: #05060f; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; font-family: sans-serif; color: #ccd; }
+  canvas { height: 86vh; aspect-ratio: 9 / 16; background: #000; }
+  body.render { display: block; }
+  body.render canvas { height: auto; width: 1080px; }
+  body.render #ui { display: none; }
+  #ui { display: flex; gap: 10px; align-items: center; width: min(90vw, 48.4vh); }
+  #ui input { flex: 1; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="ui"><button id="play">▶︎ tocar</button><input id="scrub" type="range" min="0" max="1000" value="0"><span id="tt">0.0s</span></div>
+<audio id="aud" src="build/narracao.wav" preload="auto"></audio>
+<script src="build/timeline.js"></script>
+<script src="engine.js"></script>
+</body>
+</html>

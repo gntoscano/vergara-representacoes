@@ -1,0 +1,20 @@
+{
+  "titulo": "Por que o céu é azul?",
+  "voz": "pm_alex",
+  "velocidade": "1.12",
+  "cenas": [
+    { "id": "s01", "fala": "Por que o céu é azul?" },
+    { "id": "s02", "fala": "Se a luz do Sol é branca, de onde vem esse azul?" },
+    { "id": "s03", "fala": "A resposta está numa camada fininha de ar em volta da Terra." },
+    { "id": "s04", "fala": "A luz do Sol parece branca, mas é uma mistura de todas as cores." },
+    { "id": "s05", "fala": "Cada cor é uma onda. O vermelho tem ondas longas. O azul, ondas curtas." },
+    { "id": "s06", "fala": "Agora chega mais perto. Muito mais perto." },
+    { "id": "s07", "fala": "O ar é feito de moléculas de nitrogênio e oxigênio. Perto delas, uma onda de luz é gigante." },
+    { "id": "s08", "fala": "Quando a luz passa por elas, é espalhada pra todo lado. E as ondas curtas se espalham muito mais." },
+    { "id": "s09", "fala": "O azul se espalha quase seis vezes mais que o vermelho." },
+    { "id": "s10", "fala": "Por isso, pra onde você olha, chega luz azul espalhada. Esse é o azul do céu." },
+    { "id": "s11", "fala": "E o violeta, que é ainda mais curto? O Sol manda menos violeta, e nosso olho quase não enxerga." },
+    { "id": "s12", "fala": "No fim da tarde, a luz cruza muito mais ar até você. O azul se perde no caminho, e sobra o laranja e o vermelho." },
+    { "id": "s13", "fala": "Segue pra mais ciência do jeito simples." }
+  ]
+}
